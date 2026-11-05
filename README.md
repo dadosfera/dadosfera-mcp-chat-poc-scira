@@ -1,3 +1,12 @@
+> [!WARNING]
+> **DEPRECATED — this repository is no longer maintained.**
+>
+> This was a Dadosfera proof of concept (POC) built on top of the open-source [Scira MCP Chat](https://github.com/zaidmukaddam/scira-mcp-chat). It has been replaced by the **Autodrive module** on the Dadosfera platform, which is developed in a private repository.
+>
+> - No new features, fixes or security updates will be published here.
+> - Do not deploy this code to production or expose it to the internet: it has no authentication and it is not hardened.
+> - The code is kept only as a historical reference. For the supported chat, contact Dadosfera at [dadosfera.ai](https://dadosfera.ai).
+
 <a href="https://mcp.scira.ai">
   <h1 align="center">Scira MCP Chat</h1>
 </a>
